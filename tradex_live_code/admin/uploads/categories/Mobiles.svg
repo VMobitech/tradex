@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12.5" height="22" viewBox="0 0 12.5 22">
+  <defs>
+    <clipPath id="clip-Mobiles">
+      <rect width="12.5" height="22"/>
+    </clipPath>
+  </defs>
+  <g id="Mobiles" clip-path="url(#clip-Mobiles)">
+    <g id="smartphone_2_" data-name="smartphone (2)" transform="translate(-110.933 1)">
+      <g id="Group_77" data-name="Group 77" transform="translate(114.783 1.05)">
+        <g id="Group_76" data-name="Group 76">
+          <path id="Path_96" data-name="Path 96" d="M208.651,25.6h-3.5a.35.35,0,1,0,0,.7h3.5a.35.35,0,1,0,0-.7Z" transform="translate(-204.801 -25.6)" fill="#00529b"/>
+        </g>
+      </g>
+      <g id="Group_79" data-name="Group 79" transform="translate(120.383 1.05)">
+        <g id="Group_78" data-name="Group 78">
+          <path id="Path_97" data-name="Path 97" d="M342.034,25.6h-.35a.35.35,0,0,0,0,.7h.35a.35.35,0,0,0,0-.7Z" transform="translate(-341.334 -25.6)"/>
+        </g>
+      </g>
+      <g id="Group_81" data-name="Group 81" transform="translate(115.483 17.85)">
+        <g id="Group_80" data-name="Group 80">
+          <path id="Path_98" data-name="Path 98" d="M223.7,435.2h-.869a.967.967,0,0,0-.966.966v.169a.967.967,0,0,0,.965.965h.869a.967.967,0,0,0,.966-.965v-.169A.967.967,0,0,0,223.7,435.2Zm.265,1.135a.266.266,0,0,1-.265.265h-.869a.266.266,0,0,1-.266-.265v-.169a.266.266,0,0,1,.266-.266h.869a.266.266,0,0,1,.266.266Z" transform="translate(-221.867 -435.2)" fill="#e44132"/>
+        </g>
+      </g>
+      <g id="Group_83" data-name="Group 83" transform="translate(110.933)">
+        <g id="Group_82" data-name="Group 82">
+          <path id="Path_99" data-name="Path 99" d="M121.568,0H112.2a1.267,1.267,0,0,0-1.265,1.265V19.735A1.267,1.267,0,0,0,112.2,21h9.369a1.267,1.267,0,0,0,1.265-1.265V1.265A1.267,1.267,0,0,0,121.568,0Zm.565,19.735a.566.566,0,0,1-.565.565H112.2a.566.566,0,0,1-.565-.565V1.265A.566.566,0,0,1,112.2.7h9.369a.566.566,0,0,1,.565.565v18.47Z" transform="translate(-110.933)"/>
+        </g>
+      </g>
+      <g id="Group_85" data-name="Group 85" transform="translate(110.933 2.1)">
+        <g id="Group_84" data-name="Group 84">
+          <path id="Path_100" data-name="Path 100" d="M122.484,51.2h-11.2a.35.35,0,0,0-.35.35v14.7a.35.35,0,0,0,.35.35h11.2a.35.35,0,0,0,.35-.35V51.55A.35.35,0,0,0,122.484,51.2Zm-.35,14.7h-10.5v-14h10.5Z" transform="translate(-110.934 -51.2)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

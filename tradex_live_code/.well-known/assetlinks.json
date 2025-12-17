@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.versatilemobitech.tradex",
+      "sha256_cert_fingerprints": [
+        "F1:4E:CB:4B:FF:4E:DD:98:A8:CD:AD:D9:A6:4F:45:99:1C:C4:75:0D:0F:2C:D0:B5:C4:2F:C8:1D:8F:E8:60:57",
+        "1B:32:B7:B0:C6:67:0A:3B:2C:96:90:FE:DE:1E:0B:73:11:49:73:EE:D6:49:92:01:EC:1F:4D:43:F6:7C:D9:AE"
+      ]
+    }
+  }
+]

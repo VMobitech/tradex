@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="22" viewBox="0 0 14 22">
+  <defs>
+    <clipPath id="clip-Home_Appliances">
+      <rect width="14" height="22"/>
+    </clipPath>
+  </defs>
+  <g id="Home_Appliances" data-name="Home Appliances" clip-path="url(#clip-Home_Appliances)">
+    <g id="icon_1_" data-name="icon (1)" transform="translate(-2.959 1)">
+      <g id="Group_137" data-name="Group 137" transform="translate(2.959)">
+        <path id="Path_127" data-name="Path 127" d="M15.1,0H4.577A1.621,1.621,0,0,0,2.959,1.618V18.265a1.62,1.62,0,0,0,1.618,1.618H4.6a.92.92,0,0,0-.027.212A.906.906,0,0,0,5.483,21h.5a.905.905,0,0,0,.906-.906.858.858,0,0,0-.028-.212h6.067a.858.858,0,0,0-.027.212.9.9,0,0,0,.9.906h.5a.905.905,0,0,0,.906-.906.929.929,0,0,0-.029-.22,1.617,1.617,0,0,0,1.534-1.609V1.618A1.623,1.623,0,0,0,15.1,0ZM4.577,1.387H15.1a.231.231,0,0,1,.23.231v5.8H4.346v-5.8A.232.232,0,0,1,4.577,1.387ZM15.1,18.495H4.577a.232.232,0,0,1-.231-.23V8.806H15.328v9.458A.233.233,0,0,1,15.1,18.495Z" transform="translate(-2.959 0)" fill="#030104"/>
+        <rect id="Rectangle_26" data-name="Rectangle 26" width="1.388" height="2.023" transform="translate(2.542 3.121)" fill="#e44132"/>
+        <rect id="Rectangle_27" data-name="Rectangle 27" width="1.388" height="3.068" transform="translate(2.542 9.941)" fill="#e44132"/>
+      </g>
+    </g>
+  </g>
+</svg>

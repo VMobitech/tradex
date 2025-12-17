@@ -1,0 +1,50 @@
+[16-Dec-2024 07:12:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:17:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:22:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:26:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:26:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:34:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:35:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:38:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 07:56:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
+[16-Dec-2024 08:04:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'tradexma_tradex'@'localhost' (using password: YES) in /home/tradex/public_html/index.php:3
+Stack trace:
+#0 /home/tradex/public_html/index.php(3): mysqli_connect('localhost', 'tradexma_tradex', 'Versatile@2021', 'tradexma_tradex')
+#1 {main}
+  thrown in /home/tradex/public_html/index.php on line 3
